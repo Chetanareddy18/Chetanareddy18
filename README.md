@@ -242,16 +242,32 @@ Founded and leading **Oronzo LLP**, a multi-vertical technology group operating 
 ### 🔒 [Shadow AI](https://github.com/Chetanareddy18/ShadowAI) ⭐ Active
 **Enterprise AI Security Gateway** — *Currently Building*
 
-Production-grade gateway between users and any LLM. Intercepts every prompt, scans for threats, enforces per-org policies — all in real time.
+Full-stack gateway between users and any LLM — FastAPI security engine, React admin portal, and a 3D marketing landing page, all in one repo.
 
-- 🔍 **15 security layers**: Auth (JWT+SHA-256) → Rate Limiting → 20+ Regex patterns → Semantic Injection (TF-IDF + LogReg) → PII Scanner → Topic Classification → Policy Engine → Response Scanner
+- 🔍 **13-step pipeline**: Auth (JWT+SHA-256) → Rate Limiting → 20+ Regex patterns → Semantic Injection (TF-IDF + LogReg) → PII/Secret Scan → Topic Classification (8 domains) → Policy Engine → Response Scanner
 - 🧠 **IsolationForest** per-user behavioural anomaly detection
-- 🗃️ **PostgreSQL** audit log — every interaction persisted
+- 🗃️ **SQLAlchemy** audit log (SQLite dev / PostgreSQL prod) — every interaction persisted
 - 🔔 **Slack + SMTP** alerts on critical risk
-- 📊 **6-tab Streamlit** SOC dashboard — threats, topics, user behaviour, time-series
-- 📈 **Prometheus** `/metrics` endpoint + Admin API
+- 📊 **React 19 admin portal** — live SSE threat feed, KPI dashboard, prompt studio, CSV export
+- 📈 **Prometheus** `/metrics` endpoint + Admin API · OWASP Top 10 mitigations applied
 
-`FastAPI` `IsolationForest` `TF-IDF` `PostgreSQL` `Docker` `Prometheus` `Streamlit`
+`FastAPI` `scikit-learn` `React` `TypeScript` `PostgreSQL` `Docker` `Prometheus`
+
+---
+
+### 🧑‍⚖️ [AI Legal Document Assistant](https://github.com/Chetanareddy18/AI_Legal_Assistant-)
+**Agentic RAG System**
+
+Production-grade agentic RAG for legal documents — multi-agent pipeline decomposes questions, retrieves grounded evidence, and returns a cited, explainable answer.
+
+- 🤖 **Multi-agent orchestration (LangGraph)**: Planner → Researcher → Reviewer, with adaptive multi-hop re-research
+- 🛠️ **MCP-style tool registry** — uniform tool orchestration for search, calculators, summarization, KG lookups
+- 🖼️ **Multi-modal RAG** — charts/diagrams from PDFs indexed in a shared CLIP embedding space alongside text
+- 🕸️ **Knowledge graphs** (NetworkX + NER) — entity-relation graphs from legal documents
+- 🔌 **Pluggable vector backends** — local FAISS or cloud Pinecone via one env variable
+- 🔐 Production-hardened: typed exceptions, API-key auth, rate limiting, health probes, Docker, CI
+
+`LangGraph` `LangChain` `FAISS` `Pinecone` `CLIP` `NetworkX` `FastAPI` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
@@ -516,41 +532,37 @@ Multi-agent RL for adaptive drone communication networks with Unity 3D visualisa
 ## 📜 Certifications
 
 <details>
-<summary><b>☁️ Generative AI & Cloud</b> &nbsp;·&nbsp; AWS &middot; Google Cloud &middot; IBM &nbsp;·&nbsp; <i>click to expand</i></summary>
+<summary><b>☁️ Generative AI & Cloud</b> &nbsp;·&nbsp; AWS &middot; IBM &nbsp;·&nbsp; <i>click to expand</i></summary>
 <br/>
 
-| Certificate | Issuer |
-|---|---|
-| Operationalizing Generative AI Applications (FMOps/LLMOps) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
-| AWS Academy Generative AI Foundations | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
-| Intro to Generative AI: A Beginner's Primer | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) |
-| Watson Services: Rapid Development for AI | ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) |
+| Certificate | Issuer | Date |
+|---|---|---|
+| Operationalize Generative AI Applications (FMOps/LLMOps) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) | Nov 2025 |
+| AWS Academy Graduate — Generative AI Foundations | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) | 2025 |
+| Watson Services — Rapid Development for AI | ![IBM](https://img.shields.io/badge/IBM_CEP-052FAD?style=flat-square&logo=ibm&logoColor=white) | Nov 2025 |
 
 </details>
 
 <details>
-<summary><b>🤖 AI, ML & Data Science</b> &nbsp;·&nbsp; NPTEL &middot; Imperial College &middot; DeepLearning.AI &middot; IBM &middot; UC San Diego &nbsp;·&nbsp; <i>click to expand</i></summary>
+<summary><b>📊 Data Science & Analytics</b> &nbsp;·&nbsp; Google Career Certificates &nbsp;·&nbsp; <i>click to expand</i></summary>
 <br/>
 
-| Certificate | Issuer |
-|---|---|
-| User-Centric Computing for HCI — **Elite Top 2%** 🏆 | ![NPTEL](https://img.shields.io/badge/NPTEL-IIT_Guwahati-FF6B35?style=flat-square) |
-| Mathematics for Machine Learning | ![Imperial](https://img.shields.io/badge/Imperial_College_London-003E74?style=flat-square) |
-| Probability & Statistics for ML & DS | ![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI-FF6F00?style=flat-square) |
-| Python for Data Science, AI & Development | ![IBM](https://img.shields.io/badge/IBM_Coursera-052FAD?style=flat-square&logo=ibm&logoColor=white) |
-| Data Structures | ![UCSD](https://img.shields.io/badge/UC_San_Diego_Coursera-182B49?style=flat-square) |
-| Introduction to NoSQL Databases | ![IBM](https://img.shields.io/badge/IBM_Coursera-052FAD?style=flat-square&logo=ibm&logoColor=white) |
+| Certificate | Issuer | Date |
+|---|---|---|
+| **Google Advanced Data Analytics** Professional Certificate (7 courses) | ![Google](https://img.shields.io/badge/Google_Career_Certificates-4285F4?style=flat-square&logo=google&logoColor=white) | Mar 2026 |
 
 </details>
 
 <details>
-<summary><b>🏢 Industry Simulations</b> &nbsp;·&nbsp; Tata Group (Forage) &nbsp;·&nbsp; <i>click to expand</i></summary>
+<summary><b>🤖 AI, ML & Mathematics</b> &nbsp;·&nbsp; Imperial College London &middot; HKUST &middot; IBM &middot; NPTEL &nbsp;·&nbsp; <i>click to expand</i></summary>
 <br/>
 
-| Certificate | Issuer |
-|---|---|
-| GenAI-Powered Data Analytics | ![Tata](https://img.shields.io/badge/Tata_Group-Forage-00A0DC?style=flat-square) |
-| Data Visualization for Business Insights | ![Tata](https://img.shields.io/badge/Tata_Group-Forage-00A0DC?style=flat-square) |
+| Certificate | Issuer | Date |
+|---|---|---|
+| User-Centric Computing for HCI — **Elite Top 2%** 🏆 | ![NPTEL](https://img.shields.io/badge/NPTEL-IIT_Guwahati-FF6B35?style=flat-square) | Jan–Mar 2026 |
+| Mathematics for Machine Learning Specialization (3 courses: Linear Algebra · Multivariate Calculus · PCA) | ![Imperial](https://img.shields.io/badge/Imperial_College_London-003E74?style=flat-square) | Feb 2025 |
+| Matrix Algebra for Engineers | ![HKUST](https://img.shields.io/badge/HKUST_Coursera-003366?style=flat-square) | Nov 2023 |
+| Python for Data Science, AI & Development | ![IBM](https://img.shields.io/badge/IBM_Coursera-052FAD?style=flat-square&logo=ibm&logoColor=white) | May 2025 |
 
 </details>
 
