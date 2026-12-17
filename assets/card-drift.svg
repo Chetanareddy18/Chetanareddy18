@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330" role="img" aria-label="DRIFT: A regime-informed, friction-aware reward for deep RL trading agents, built to neither overtrade nor freeze.">
+<title>DRIFT: A regime-informed, friction-aware reward for deep RL trading agents, built to neither overtrade nor freeze.</title>
+<defs>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#34D399" stop-opacity="0.22"/><stop offset="0.6" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+  <clipPath id="cc"><rect width="620" height="330" rx="20"/></clipPath>
+  <style>.run { stroke-dasharray: 140 1760; animation: run 6s linear infinite; } @keyframes run { to { stroke-dashoffset: -1900; } }
+  .pulse { animation: pulse 2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .35; } }</style>
+</defs>
+<g clip-path="url(#cc)"><rect width="620" height="330" fill="#0E1424"/><rect width="620" height="330" fill="url(#gl)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#1E2740" stroke-width="1.5"/>
+<rect class="run" x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+<circle class="pulse" cx="34" cy="40" r="5" fill="#34D399"/>
+<text x="48" y="45" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#34D399">RESEARCH · DEEP REINFORCEMENT LEARNING</text>
+<text x="28" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#tg)">DRIFT</text>
+
+<text x="28" y="124" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">A regime-informed, friction-aware reward for deep RL trading</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">agents, built to neither overtrade nor freeze.</text>
+<rect x="28" y="176" width="3" height="18" rx="1.5" fill="#34D399"/><text x="42" y="190" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#34D399">test once</text><text x="135" y="190" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">held-out set touched a single time, logged</text>
+<rect x="28" y="206" width="3" height="18" rx="1.5" fill="#34D399"/><text x="42" y="220" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#34D399">IQM + CI</text><text x="126" y="220" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">results reported across seeds</text>
+<rect x="28" y="236" width="3" height="18" rx="1.5" fill="#34D399"/><text x="42" y="250" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#34D399">3 papers</text><text x="126" y="250" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">project report, IEEE and APA drafts</text>
+<rect x="28" y="280" width="85.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="70.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">Gymnasium</text>
+<rect x="121.49999999999999" y="280" width="145.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="194.2" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">Stable-Baselines3</text>
+<rect x="275.0" y="280" width="100.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="325.2" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">HMM regimes</text>
+<text x="592" y="297" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" fill="#34D399">private research repo</text>
+</svg>

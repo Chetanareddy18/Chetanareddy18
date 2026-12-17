@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330" role="img" aria-label="IncidentOps: A benchmark where AI agents triage, diagnose and fix simulated fintech production outages, scored by deterministic graders.">
+<title>IncidentOps: A benchmark where AI agents triage, diagnose and fix simulated fintech production outages, scored by deterministic graders.</title>
+<defs>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#FB923C" stop-opacity="0.22"/><stop offset="0.6" stop-color="#FB923C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+  <clipPath id="cc"><rect width="620" height="330" rx="20"/></clipPath>
+  <style>.run { stroke-dasharray: 140 1760; animation: run 6s linear infinite; } @keyframes run { to { stroke-dashoffset: -1900; } }
+  .pulse { animation: pulse 2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .35; } }</style>
+</defs>
+<g clip-path="url(#cc)"><rect width="620" height="330" fill="#0E1424"/><rect width="620" height="330" fill="url(#gl)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#1E2740" stroke-width="1.5"/>
+<rect class="run" x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#FB923C" stroke-width="2" stroke-linecap="round"/>
+<circle class="pulse" cx="34" cy="40" r="5" fill="#FB923C"/>
+<text x="48" y="45" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#FB923C">OPENENV BENCHMARK · AI AGENTS</text>
+<text x="28" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#tg)">IncidentOps</text>
+
+<text x="28" y="124" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">A benchmark where AI agents triage, diagnose and fix simulated</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">fintech production outages, scored by deterministic graders.</text>
+<rect x="28" y="176" width="3" height="18" rx="1.5" fill="#FB923C"/><text x="42" y="190" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FB923C">5 scenarios</text><text x="153" y="190" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">13 typed actions per episode</text>
+<rect x="28" y="206" width="3" height="18" rx="1.5" fill="#FB923C"/><text x="42" y="220" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FB923C">11 endpoints</text><text x="162" y="220" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">plug in any LLM or RL agent over REST</text>
+<rect x="28" y="236" width="3" height="18" rx="1.5" fill="#FB923C"/><text x="42" y="250" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FB923C">90 tests</text><text x="126" y="250" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">all passing, Dockerised</text>
+<rect x="28" y="280" width="70.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="63.2" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">OpenEnv</text>
+<rect x="106.5" y="280" width="70.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="141.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">FastAPI</text>
+<rect x="185.0" y="280" width="78.0" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="224.0" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">Pydantic</text>
+<rect x="271.0" y="280" width="63.0" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="302.5" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">Docker</text>
+<text x="592" y="297" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" fill="#FB923C">view repo →</text>
+</svg>

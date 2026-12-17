@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330" role="img" aria-label="TriageX: Incident desk that suggests priority while you type, escalates before an SLA breach, and hash-chains every change (SHA-256).">
+<title>TriageX: Incident desk that suggests priority while you type, escalates before an SLA breach, and hash-chains every change (SHA-256).</title>
+<defs>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="0.6" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <clipPath id="cc"><rect width="620" height="330" rx="20"/></clipPath>
+  <style>.run { stroke-dasharray: 140 1760; animation: run 6s linear infinite; } @keyframes run { to { stroke-dashoffset: -1900; } }
+  .pulse { animation: pulse 2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .35; } }</style>
+</defs>
+<g clip-path="url(#cc)"><rect width="620" height="330" fill="#0E1424"/><rect width="620" height="330" fill="url(#gl)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#1E2740" stroke-width="1.5"/>
+<rect class="run" x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+<circle class="pulse" cx="34" cy="40" r="5" fill="#22D3EE"/>
+<text x="48" y="45" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#22D3EE">INCIDENT MANAGEMENT · FULL STACK + ML</text>
+<text x="28" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#tg)">TriageX</text>
+
+<text x="28" y="124" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">Incident desk that suggests priority while you type, escalates</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">before an SLA breach, and hash-chains every change (SHA-256).</text>
+<rect x="28" y="176" width="3" height="18" rx="1.5" fill="#22D3EE"/><text x="42" y="190" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#22D3EE">0.786 AUC</text><text x="135" y="190" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">SLA-breach model, 24,918 real incidents</text>
+<rect x="28" y="206" width="3" height="18" rx="1.5" fill="#22D3EE"/><text x="42" y="220" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#22D3EE">0.378 F1</text><text x="126" y="220" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">priority model vs 0.244 baseline</text>
+<rect x="28" y="236" width="3" height="18" rx="1.5" fill="#22D3EE"/><text x="42" y="250" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#22D3EE">89 tests</text><text x="126" y="250" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">65 server + 24 ML, CI green</text>
+<rect x="28" y="280" width="55.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="55.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">React</text>
+<rect x="91.5" y="280" width="93.0" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="138.0" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">TypeScript</text>
+<rect x="192.5" y="280" width="70.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="227.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">MongoDB</text>
+<rect x="271.0" y="280" width="85.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="313.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">Socket.IO</text>
+<rect x="364.5" y="280" width="70.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="399.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">FastAPI</text>
+<text x="592" y="297" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" fill="#22D3EE">view repo →</text>
+</svg>

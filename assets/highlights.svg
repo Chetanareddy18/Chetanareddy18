@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-label="Highlights: 1st place Nasiko Build-A-Thon 2026, Top 49 Secure AI Hackathon, CGPA 9.63 Gold Medal, NPTEL Elite Top 2%">
+<title>Highlights: 1st place Nasiko Build-A-Thon 2026, Top 49 Secure AI Hackathon, CGPA 9.63 Gold Medal, NPTEL Elite Top 2%</title>
+<defs><style>
+  .t { opacity: 0; animation: up 0.8s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes up { from { opacity:0; transform: translateY(18px);} to { opacity:1; transform: translateY(0);} }
+  .shine { animation: shine 4.5s ease-in-out infinite; }
+  @keyframes shine { 0% { transform: translateX(-120px);} 60%,100% { transform: translateX(440px);} }
+</style>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="n0" x1="0" x2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#E6EDF3"/></linearGradient><clipPath id="c0"><rect x="0" y="0" width="308" height="200" rx="18"/></clipPath>
+<linearGradient id="n1" x1="0" x2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#E6EDF3"/></linearGradient><clipPath id="c1"><rect x="324" y="0" width="308" height="200" rx="18"/></clipPath>
+<linearGradient id="n2" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#E6EDF3"/></linearGradient><clipPath id="c2"><rect x="648" y="0" width="308" height="200" rx="18"/></clipPath>
+<linearGradient id="n3" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#E6EDF3"/></linearGradient><clipPath id="c3"><rect x="972" y="0" width="308" height="200" rx="18"/></clipPath>
+</defs>
+<g class="t" style="animation-delay:0.00s">
+  <rect x="0.5" y="0.5" width="307" height="199" rx="18" fill="#0E1424" stroke="#FBBF24" stroke-opacity="0.35"/>
+  <rect x="0" y="0" width="308" height="4" rx="2" fill="#FBBF24" clip-path="url(#c0)"/>
+  <g clip-path="url(#c0)"><rect class="shine" style="animation-delay:0.0s" x="-120" y="0" width="120" height="200" fill="url(#sh)"/></g>
+  <text x="28" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#n0)">1st</text>
+  <text x="28" y="136" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">Nasiko Build-A-Thon 2026</text>
+  <text x="28" y="164" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#7D8799">Online Edition · Team Compact</text>
+</g>
+<g class="t" style="animation-delay:0.15s">
+  <rect x="324.5" y="0.5" width="307" height="199" rx="18" fill="#0E1424" stroke="#F472B6" stroke-opacity="0.35"/>
+  <rect x="324" y="0" width="308" height="4" rx="2" fill="#F472B6" clip-path="url(#c1)"/>
+  <g clip-path="url(#c1)"><rect class="shine" style="animation-delay:0.6s" x="204" y="0" width="120" height="200" fill="url(#sh)"/></g>
+  <text x="352" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#n1)">Top 49</text>
+  <text x="352" y="136" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">Secure AI Hackathon</text>
+  <text x="352" y="164" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#7D8799">IIT Madras × BITS Goa (MeitY)</text>
+</g>
+<g class="t" style="animation-delay:0.30s">
+  <rect x="648.5" y="0.5" width="307" height="199" rx="18" fill="#0E1424" stroke="#A78BFA" stroke-opacity="0.35"/>
+  <rect x="648" y="0" width="308" height="4" rx="2" fill="#A78BFA" clip-path="url(#c2)"/>
+  <g clip-path="url(#c2)"><rect class="shine" style="animation-delay:1.2s" x="528" y="0" width="120" height="200" fill="url(#sh)"/></g>
+  <text x="676" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#n2)">9.63</text>
+  <text x="676" y="136" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">CGPA · Gold Medal</text>
+  <text x="676" y="164" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#7D8799">for Academic Performance, Woxsen</text>
+</g>
+<g class="t" style="animation-delay:0.45s">
+  <rect x="972.5" y="0.5" width="307" height="199" rx="18" fill="#0E1424" stroke="#22D3EE" stroke-opacity="0.35"/>
+  <rect x="972" y="0" width="308" height="4" rx="2" fill="#22D3EE" clip-path="url(#c3)"/>
+  <g clip-path="url(#c3)"><rect class="shine" style="animation-delay:1.8s" x="852" y="0" width="120" height="200" fill="url(#sh)"/></g>
+  <text x="1000" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#n3)">Top 2%</text>
+  <text x="1000" y="136" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">NPTEL Elite</text>
+  <text x="1000" y="164" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#7D8799">IIT Guwahati · scored 87%</text>
+</g>
+</svg>

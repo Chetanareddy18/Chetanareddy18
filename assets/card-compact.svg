@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330" role="img" aria-label="Compact Tool Schemas: Compact encoding of LLM tool definitions for the Nasiko agent runtime: fewer prompt tokens, same tool-call accuracy.">
+<title>Compact Tool Schemas: Compact encoding of LLM tool definitions for the Nasiko agent runtime: fewer prompt tokens, same tool-call accuracy.</title>
+<defs>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#FBBF24" stop-opacity="0.22"/><stop offset="0.6" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+  <clipPath id="cc"><rect width="620" height="330" rx="20"/></clipPath>
+  <style>.run { stroke-dasharray: 140 1760; animation: run 6s linear infinite; } @keyframes run { to { stroke-dashoffset: -1900; } }
+  .pulse { animation: pulse 2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .35; } }</style>
+</defs>
+<g clip-path="url(#cc)"><rect width="620" height="330" fill="#0E1424"/><rect width="620" height="330" fill="url(#gl)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#1E2740" stroke-width="1.5"/>
+<rect class="run" x="0.75" y="0.75" width="618.5" height="328.5" rx="20" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+<circle class="pulse" cx="34" cy="40" r="5" fill="#FBBF24"/>
+<text x="48" y="45" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#FBBF24">LLM TOOLING · OPEN SOURCE</text>
+<text x="28" y="92" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#tg)">Compact Tool Schemas</text>
+
+<rect x="497.8" y="25" width="94.2" height="26" rx="13.0" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.45"/><text x="544.9" y="42.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="0.6" fill="#FBBF24">1ST PLACE</text>
+<text x="28" y="124" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">Compact encoding of LLM tool definitions for the Nasiko agent</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" fill="#B4BECD">runtime: fewer prompt tokens, same tool-call accuracy.</text>
+<rect x="28" y="176" width="3" height="18" rx="1.5" fill="#FBBF24"/><text x="42" y="190" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FBBF24">57% fewer</text><text x="135" y="190" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">tokens on tool definitions</text>
+<rect x="28" y="206" width="3" height="18" rx="1.5" fill="#FBBF24"/><text x="42" y="220" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FBBF24">15 / 15</text><text x="117" y="220" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">clean decodes across 5 open models</text>
+<rect x="28" y="236" width="3" height="18" rx="1.5" fill="#FBBF24"/><text x="42" y="250" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#FBBF24">Team Compact</text><text x="162" y="250" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#B4BECD">1st, Nasiko Build-A-Thon 2026 (online)</text>
+<rect x="28" y="280" width="138.0" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="97.0" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">LLM tool calling</text>
+<rect x="174.0" y="280" width="115.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="231.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">token budgets</text>
+<rect x="297.5" y="280" width="70.5" height="24" rx="12.0" fill="#9AA4B5" fill-opacity="0.08" stroke="#7D8799" stroke-opacity="0.45"/><text x="332.8" y="296.1" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#AEB7C6">PR #232</text>
+<text x="592" y="297" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" fill="#FBBF24">view PR →</text>
+</svg>
