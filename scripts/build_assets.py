@@ -523,6 +523,10 @@ def timeline():
         ("APR — JUN 2026", "AI/ML & Data Engineering Intern", "Apollo Hospitals, Hyderabad", CYAN,
          ["Published a simulated ICU vitals dataset on Kaggle: 383,540 records, 500 patients, 170+ downloads.",
           "Built an InfluxDB pipeline (61,930 rows, 19 SQL queries); causal ML recovered the true effect (-0.46 vs -0.51 days)."]),
+        ("JUN — JUL 2025", "Web Developer Intern", "ITSR", PINK,
+         ["Built user-facing web features, working with design and development teams."]),
+        ("MAY — JUN 2025", "WordPress Developer Intern", "Sarvani Software Solutions", ORANGE,
+         ["Built responsive websites in WordPress with Elementor."]),
         ("APR — MAY 2025", "AI Development Intern", "Quad One", AMBER,
          ["Built an AI chatbot and supported AI-agent and healthcare-analytics dashboard work."]),
     ]
@@ -547,7 +551,7 @@ def timeline():
             p.append(f'<text x="268" y="{cy + 38 + 26*j}" font-family="{SANS}" font-size="15.5" fill="{SOFT}">{e(ln)}</text>')
         p.append("</g>")
         y += heights[i]
-    save("experience.svg", "\n".join(p), W, H, "Experience: Oronzo LLP, Apollo Hospitals, Quad One")
+    save("experience.svg", "\n".join(p), W, H, "Experience: Oronzo LLP, Apollo Hospitals, ITSR, Sarvani Software Solutions, Quad One")
 
 
 # ---------------------------------------------------------------- education

@@ -65,7 +65,7 @@
 
 <img src="assets/h-exp.svg" width="100%" alt="05 Experience"/>
 
-<img src="assets/experience.svg" width="100%" alt="Experience: Product Management and Systems Engineering Intern at Oronzo LLP (Apr 2026 to now), AI/ML and Data Engineering Intern at Apollo Hospitals (Apr to Jun 2026), AI Development Intern at Quad One (Apr to May 2025)"/>
+<img src="assets/experience.svg" width="100%" alt="Experience: Product Management and Systems Engineering Intern at Oronzo LLP (Apr 2026 to now), AI/ML and Data Engineering Intern at Apollo Hospitals (Apr to Jun 2026), Web Developer Intern at ITSR (Jun to Jul 2025), WordPress Developer Intern at Sarvani Software Solutions (May to Jun 2025), AI Development Intern at Quad One (Apr to May 2025)"/>
 
 <br/>
 
@@ -125,7 +125,7 @@
 | 🔐 | **Top 49 nationally, Secure AI Hackathon**, IIT Madras × BITS Pilani Goa (MeitY) |
 | 🎓 | **Gold Medal for Academic Performance**, Woxsen University (CGPA 9.63) |
 | 🏅 | **NPTEL Elite, Top 2% nationally**, IIT Guwahati |
-| 🎤 | **Invited Speaker, Initium 2026**, Apollo Institute of Hospital Administration |
+| 🎤 | **Chief Guest & Speaker, Initium 2026**, Apollo Institute of Hospital Administration |
 | 🌏 | **Japan Design Expo**, Woxsen University international representative |
 | ⚡ | **Top 10, Innoverse 12-hour hackathon** |
 | 🎯 | **AIR 89 & State Rank 31**, NASO Olympiad |
