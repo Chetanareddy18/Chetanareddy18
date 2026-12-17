@@ -11,6 +11,8 @@
 
 </div>
 
+<img src="assets/ticker.svg" width="100%" alt="LangGraph · Causal ML · Agentic RAG · LLM Security · FastAPI · DYNOTEARS · React + TypeScript · Agent Memory · SQL &amp; ETL · Power BI · Docker · scikit-learn · MongoDB · Prophet"/>
+
 <br/>
 
 <img src="assets/h-about.svg" width="100%" alt="01 About"/>

@@ -90,6 +90,23 @@ def hero():
   <circle cx="760" cy="-40" r="240" fill="url(#glowC)">
     <animateTransform attributeName="transform" type="translate" values="0 0;-40 60;0 0" dur="18s" repeatCount="indefinite"/></circle>
 """]
+    # twinkling stars
+    for _ in range(46):
+        sx, sy = random.uniform(10, W - 10), random.uniform(10, H - 10)
+        d = random.uniform(2, 5)
+        p.append(f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="{random.uniform(0.6, 1.6):.1f}" fill="#fff" opacity="0.1">'
+                 f'<animate attributeName="opacity" values="0.05;0.7;0.05" dur="{d:.1f}s" begin="{random.uniform(0, 4):.1f}s" repeatCount="indefinite"/></circle>')
+    # orbit rings around the network
+    cx, cy = 1000, 205
+    p.append(f"""<g fill="none">
+  <circle cx="{cx}" cy="{cy}" r="186" stroke="{VIOLET}" stroke-opacity="0.25" stroke-dasharray="2 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="60s" repeatCount="indefinite"/></circle>
+  <ellipse cx="{cx}" cy="{cy}" rx="200" ry="70" stroke="{CYAN}" stroke-opacity="0.22" transform="rotate(-18 {cx} {cy})"/>
+  <ellipse cx="{cx}" cy="{cy}" rx="200" ry="70" stroke="{PINK}" stroke-opacity="0.18" transform="rotate(22 {cx} {cy})"/>
+</g>
+<circle r="5" fill="{CYAN}"><animateMotion dur="7s" repeatCount="indefinite" path="M{cx-200},{cy} a200,70 0 1,0 400,0 a200,70 0 1,0 -400,0" rotate="0"/></circle>
+<g transform="rotate(-18 {cx} {cy})"><circle r="4" fill="{CYAN}" opacity="0.9"><animateMotion dur="9s" repeatCount="indefinite" path="M{cx-200},{cy} a200,70 0 1,1 400,0 a200,70 0 1,1 -400,0"/></circle></g>
+<g transform="rotate(22 {cx} {cy})"><circle r="4" fill="{PINK}" opacity="0.9"><animateMotion dur="11s" repeatCount="indefinite" path="M{cx+200},{cy} a200,70 0 1,1 -400,0 a200,70 0 1,1 400,0"/></circle></g>""")
     # neural network
     layers_x = [850, 950, 1050, 1150]
     counts = [4, 6, 6, 3]
@@ -130,8 +147,18 @@ def hero():
 
     # text block
     p.append(f"""
-  <g class="rise" style="animation-delay:0.1s"><text x="64" y="104" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{CYAN}">// HELLO WORLD, I'M</text></g>
-  <g class="rise" style="animation-delay:0.3s"><text x="60" y="176" font-family="{SANS}" font-size="66" font-weight="800" fill="{TEXT}" letter-spacing="-1">Palla Chetana Reddy</text></g>
+  <g class="rise" style="animation-delay:0s">
+    <rect x="64" y="34" width="292" height="30" rx="15" fill="{GREEN}" fill-opacity="0.1" stroke="{GREEN}" stroke-opacity="0.5"/>
+    <circle cx="84" cy="49" r="5" fill="{GREEN}"/>
+    <circle cx="84" cy="49" r="5" fill="none" stroke="{GREEN}" stroke-width="2"><animate attributeName="r" values="5;13" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="98" y="54" font-family="{MONO}" font-size="12.5" letter-spacing="1" fill="{GREEN}">OPEN TO AI/ML &amp; DATA ROLES</text>
+  </g>
+  <g class="rise" style="animation-delay:0.1s"><text x="64" y="108" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{CYAN}">// HELLO WORLD, I'M</text></g>
+  <linearGradient id="ng" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="760" y2="0">
+    <stop offset="0" stop-color="{TEXT}"/><stop offset="0.4" stop-color="{TEXT}"/><stop offset="0.5" stop-color="#C4B5FD"/><stop offset="0.6" stop-color="{TEXT}"/><stop offset="1" stop-color="{TEXT}"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-760 0;760 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <g class="rise" style="animation-delay:0.3s"><text x="60" y="176" font-family="{SANS}" font-size="66" font-weight="800" fill="url(#ng)" letter-spacing="-1">Palla Chetana Reddy</text></g>
   <rect x="64" y="196" height="5" rx="2.5" fill="url(#g)" width="0"><animate attributeName="width" from="0" to="380" dur="1.2s" begin="0.6s" fill="freeze"/></rect>
   <g class="rise" style="animation-delay:0.7s"><text x="64" y="254" font-family="{SANS}" font-size="27" fill="{SOFT}">I build</text></g>
   <g font-family="{SANS}" font-size="27" font-weight="700" fill="url(#g)">
@@ -222,6 +249,55 @@ def about():
 
 
 # ---------------------------------------------------------------- highlight tiles
+def odometer(text, x0, base, i, tile_x, tile_w):
+    """Digits roll like a slot machine and land on the real value; other characters stay put."""
+    size, L = 56, 70
+    cw = size * 0.6
+    out = [f'<clipPath id="o{i}"><rect x="{tile_x}" y="{base-50}" width="{tile_w}" height="{L}"/></clipPath>',
+           f'<g clip-path="url(#o{i})" font-family="{MONO}" font-size="{size}" font-weight="800" fill="url(#n{i})">']
+    cx = x0 - cw
+    for k, ch in enumerate(text):
+        cx += cw if (k == 0 or text[k-1] != " ") else cw * 0.45
+        if ch.isdigit():
+            seq = [int(ch)] + list(range(10)) + [int(ch)]  # first and last frame = real value
+            n = len(seq) - 1
+            dur = 1.8 + 0.3 * k
+            col = "".join(f'<text x="{cx:.1f}" y="{base + j*L}">{d}</text>' for j, d in enumerate(seq))
+            out.append(f'<g>{col}<animateTransform attributeName="transform" type="translate" from="0 0" to="0 {-n*L}" '
+                       f'dur="{dur:.1f}s" begin="{0.4 + 0.2*i:.1f}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.15 0.7 0.2 1"/></g>')
+        elif ch != " ":
+            out.append(f'<text x="{cx:.1f}" y="{base}">{e(ch)}</text>')
+    out.append("</g>")
+    return "".join(out)
+
+
+def ticker():
+    W, H = 1280, 58
+    words = [("LangGraph", VIOLET), ("Causal ML", PINK), ("Agentic RAG", CYAN), ("LLM Security", AMBER), ("FastAPI", GREEN),
+             ("DYNOTEARS", BLUE), ("React + TypeScript", ORANGE), ("Agent Memory", VIOLET), ("SQL & ETL", PINK),
+             ("Power BI", AMBER), ("Docker", CYAN), ("scikit-learn", GREEN), ("MongoDB", BLUE), ("Prophet", ORANGE)]
+    size, sep = 17, "   ✦   "
+    cw = size * 0.6
+    parts, x = [], 0.0
+    for w, c in words:
+        parts.append((x, w, c))
+        x += (len(w) + len(sep)) * cw
+    run = x
+    items = []
+    for rep in range(3):
+        for px, w, c in parts:
+            items.append(f'<text x="{px + rep*run:.1f}" y="36" fill="{c}">{e(w)}</text>'
+                         f'<text x="{px + rep*run + len(w)*cw:.1f}" y="36" fill="#3A4560" xml:space="preserve">{sep}</text>')
+    body = f"""<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="14"/></clipPath>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="{BG}"/><stop offset="0.08" stop-color="{BG}" stop-opacity="0"/><stop offset="0.92" stop-color="{BG}" stop-opacity="0"/><stop offset="1" stop-color="{BG}"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{PANEL}"/>
+<g font-family="{MONO}" font-size="{size}" font-weight="700">{''.join(items)}
+<animateTransform attributeName="transform" type="translate" from="0 0" to="{-run:.1f} 0" dur="{run/45:.1f}s" repeatCount="indefinite"/></g>
+<rect width="{W}" height="{H}" fill="url(#fade)"/></g>
+<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{LINE}"/>"""
+    save("ticker.svg", body, W, H, "LangGraph, causal ML, agentic RAG, LLM security, FastAPI and more")
+
+
 def highlights():
     W, H = 1280, 200
     tiles = [
@@ -248,7 +324,7 @@ def highlights():
   <rect x="{x+0.5}" y="0.5" width="{tw-1}" height="{H-1}" rx="18" fill="{PANEL}" stroke="{col}" stroke-opacity="0.35"/>
   <rect x="{x}" y="0" width="{tw}" height="4" rx="2" fill="{col}" clip-path="url(#c{i})"/>
   <g clip-path="url(#c{i})"><rect class="shine" style="animation-delay:{0.6*i:.1f}s" x="{x-120}" y="0" width="120" height="{H}" fill="url(#sh)"/></g>
-  <text x="{x+28}" y="92" font-family="{SANS}" font-size="58" font-weight="800" fill="url(#n{i})">{e(big)}</text>
+  {odometer(big, x + 28, 92, i, x, tw)}
   <text x="{x+28}" y="136" font-family="{SANS}" font-size="18" font-weight="700" fill="{TEXT}">{e(label)}</text>
   <text x="{x+28}" y="164" font-family="{MONO}" font-size="12.5" fill="{MUTED}">{e(sub)}</text>
 </g>""")
@@ -285,12 +361,12 @@ PROJECTS = [
                 ("cited", "answers grounded in retrieved passages"),
                 ("1 env var", "swap FAISS for Pinecone")],
          chips=["LangGraph", "FastAPI", "Streamlit", "FAISS", "Docker"], foot="view repo →"),
-    dict(slug="compact", color=AMBER, cat="LLM TOOLING · OPEN SOURCE", title="Compact Tool Schemas", award="1ST PLACE",
+    dict(slug="compact", color=AMBER, cat="1ST PLACE · NASIKO BUILD-A-THON 2026", title="Compact Tool Schemas",
          tag=["Compact encoding of LLM tool definitions for the Nasiko agent",
               "runtime: fewer prompt tokens, same tool-call accuracy."],
          stats=[("57% fewer", "tokens on tool definitions"),
                 ("15 / 15", "clean decodes across 5 open models"),
-                ("Team Compact", "1st, Nasiko Build-A-Thon 2026 (online)")],
+                ("Team Compact", "online edition winners, open-source PR")],
          chips=["LLM tool calling", "token budgets", "PR #232"], foot="view PR →"),
     dict(slug="shadowai", color=PINK, cat="LLM SECURITY GATEWAY", title="Shadow AI",
          tag=["Sits between users and any LLM: blocks prompt injection, scans",
@@ -316,6 +392,93 @@ PROJECTS = [
 ]
 
 
+def illus(slug, c):
+    """A small looping animation (about 180 x 84) that shows what the project does."""
+    lab = lambda t: f'<text x="90" y="84" text-anchor="middle" font-family="{MONO}" font-size="10" letter-spacing="1" fill="{MUTED}">{e(t)}</text>'
+    R = 'repeatCount="indefinite"'
+    if slug == "triagex":  # hash chain: a token walks the chain, each block lights up
+        s = [f'<line x1="14" y1="36" x2="166" y2="36" stroke="{c}" stroke-opacity="0.35" stroke-width="2"/>']
+        for k in range(4):
+            x = k * 48
+            s.append(f'<rect x="{x}" y="22" width="34" height="28" rx="6" fill="{c}" fill-opacity="0.08" stroke="{c}" stroke-width="1.5">'
+                     f'<animate attributeName="fill-opacity" values="0.08;0.08;0.55;0.08" keyTimes="0;{0.2*k+0.05:.2f};{0.2*k+0.12:.2f};1" dur="3s" {R}/></rect>'
+                     f'<text x="{x+17}" y="40" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{TEXT}">#{"a3f9"[k]}{k}</text>')
+        s.append(f'<circle r="4" fill="#fff"><animateMotion dur="3s" {R} keyPoints="0;1;1" keyTimes="0;0.75;1" calcMode="linear" path="M0,14 L180,14"/></circle>')
+        s.append(f'<text x="178" y="14" text-anchor="end" font-family="{MONO}" font-size="11" fill="{GREEN}" opacity="0">✓ verified<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.78;0.95;1" dur="3s" {R}/></text>')
+        return "".join(s) + lab("SHA-256 AUDIT CHAIN")
+    if slug == "kairos":  # causal DAG: anomaly lights up, then the root cause
+        N = {"a": (18, 16), "b": (18, 62), "c": (88, 40), "d": (160, 14), "f": (160, 64)}
+        s = []
+        for u, v in [("a", "c"), ("b", "c"), ("c", "d"), ("c", "f")]:
+            (x1, y1), (x2, y2) = N[u], N[v]
+            s.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-opacity="0.45" stroke-width="1.5"/>'
+                     f'<circle r="3" fill="{c}"><animateMotion dur="1.8s" {R} path="M{x1},{y1} L{x2},{y2}"/></circle>')
+        for k, (x, y) in N.items():
+            s.append(f'<circle cx="{x}" cy="{y}" r="8" fill="{BG}" stroke="{c}" stroke-width="2"/>')
+        s.append(f'<circle cx="160" cy="64" r="8" fill="{PINK}"><animate attributeName="opacity" values="0;1;0" dur="1s" {R}/></circle>'
+                 f'<circle cx="18" cy="16" r="8" fill="none" stroke="{AMBER}" stroke-width="2.5"><animate attributeName="r" values="8;14;8" dur="2s" {R}/></circle>')
+        return "".join(s) + lab("ROOT CAUSE → ANOMALY")
+    if slug == "compact":  # token bar shrinks by 57%
+        return (f'<text x="0" y="14" font-family="{MONO}" font-size="10" fill="{MUTED}">native</text>'
+                f'<rect x="0" y="20" width="180" height="12" rx="6" fill="{MUTED}" fill-opacity="0.45"/>'
+                f'<text x="0" y="50" font-family="{MONO}" font-size="10" fill="{c}">compact</text>'
+                f'<rect x="0" y="56" height="12" rx="6" fill="{c}" width="180"><animate attributeName="width" values="180;180;77;77;180" keyTimes="0;0.15;0.45;0.9;1" dur="4s" {R}/></rect>'
+                f'<text x="180" y="66" text-anchor="end" font-family="{MONO}" font-size="13" font-weight="700" fill="{c}" opacity="0">-57%'
+                f'<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4;0.5;0.88;1" dur="4s" {R}/></text>'
+                + lab("TOOL-DEFINITION TOKENS"))
+    if slug == "precedent":  # memory loop around an invoice
+        return (f'<circle cx="40" cy="38" r="26" fill="none" stroke="{c}" stroke-width="2" stroke-dasharray="10 6">'
+                f'<animateTransform attributeName="transform" type="rotate" from="0 40 38" to="360 40 38" dur="6s" {R}/></circle>'
+                f'<text x="40" y="42" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{c}">memory</text>'
+                f'<rect x="122" y="10" width="46" height="58" rx="5" fill="{c}" fill-opacity="0.08" stroke="{c}" stroke-width="1.5"/>'
+                + "".join(f'<rect x="130" y="{22+k*10}" width="{30-6*(k%2)}" height="3" rx="1.5" fill="{c}" fill-opacity="0.6"/>' for k in range(4))
+                + f'<circle r="3.5" fill="#fff"><animateMotion dur="2.4s" {R} path="M68,30 L120,30"/></circle>'
+                f'<circle r="3.5" fill="{c}"><animateMotion dur="2.4s" begin="1.2s" {R} path="M120,48 L68,48"/></circle>'
+                + lab("RECALL → DECIDE → RETAIN"))
+    if slug == "lextrace":  # planner -> researcher -> reviewer
+        xs = [16, 90, 164]
+        s = [f'<line x1="16" y1="34" x2="164" y2="34" stroke="{c}" stroke-opacity="0.4" stroke-width="2"/>']
+        for x, t in zip(xs, ["P", "R", "Rv"]):
+            s.append(f'<circle cx="{x}" cy="34" r="14" fill="{BG}" stroke="{c}" stroke-width="2"/>'
+                     f'<text x="{x}" y="38.5" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="{c}">{t}</text>')
+        s.append(f'<circle r="4" fill="#fff"><animateMotion dur="3s" {R} keyPoints="0;0.5;0.5;1;1" keyTimes="0;0.3;0.45;0.75;1" calcMode="linear" path="M16,34 L164,34"/></circle>')
+        s.append(f'<text x="164" y="12" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{GREEN}" opacity="0">✓ cited'
+                 f'<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.75;0.85;1" dur="3s" {R}/></text>')
+        return "".join(s) + lab("PLAN → RESEARCH → REVIEW")
+    if slug == "shadowai":  # prompts hit the shield: clean ones pass, bad ones stop
+        s = [f'<path d="M90,4 L116,14 L116,40 C116,58 104,68 90,74 C76,68 64,58 64,40 L64,14 Z" fill="{c}" fill-opacity="0.1" stroke="{c}" stroke-width="2"/>',
+             f'<clipPath id="shc"><path d="M90,4 L116,14 L116,40 C116,58 104,68 90,74 C76,68 64,58 64,40 L64,14 Z"/></clipPath>',
+             f'<rect x="60" y="0" width="60" height="3" fill="{c}" clip-path="url(#shc)"><animate attributeName="y" values="4;72;4" dur="2.2s" {R}/></rect>']
+        for k, (ok, y, b) in enumerate([(True, 26, 0), (False, 44, 0.8), (True, 56, 1.6)]):
+            if ok:
+                s.append(f'<circle r="4" fill="{GREEN}"><animateMotion dur="2.4s" begin="{b}s" {R} path="M0,{y} L180,{y}"/></circle>')
+            else:
+                s.append(f'<circle r="4" fill="{PINK}"><animateMotion dur="2.4s" begin="{b}s" {R} keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear" path="M0,{y} L58,{y}"/>'
+                         f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.6;1" dur="2.4s" begin="{b}s" {R}/></circle>')
+        return "".join(s) + lab("INJECTION BLOCKED · CLEAN PASSES")
+    if slug == "incidentops":  # heartbeat with an outage spike
+        d = "M0,44 L40,44 L50,44 L58,20 L66,66 L74,30 L80,44 L120,44 L128,36 L134,52 L140,44 L180,44"
+        return (f'<path d="{d}" fill="none" stroke="{c}" stroke-opacity="0.25" stroke-width="2"/>'
+                f'<path d="{d}" fill="none" stroke="{c}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260" stroke-dashoffset="260">'
+                f'<animate attributeName="stroke-dashoffset" values="260;0;0" keyTimes="0;0.7;1" dur="2.6s" {R}/></path>'
+                f'<circle cx="62" cy="10" r="5" fill="{PINK}"><animate attributeName="opacity" values="0;1;0" dur="0.8s" {R}/></circle>'
+                f'<text x="72" y="14" font-family="{MONO}" font-size="10" fill="{PINK}">SEV1</text>'
+                + lab("TRIAGE → DIAGNOSE → FIX"))
+    if slug == "drift":  # price path across market regimes
+        pts = [(0, 50), (20, 42), (40, 30), (60, 34), (75, 22), (95, 46), (115, 58), (135, 52), (150, 48), (165, 50), (180, 44)]
+        d = "M" + " L".join(f"{x},{y}" for x, y in pts)
+        return (f'<rect x="0" y="6" width="75" height="62" fill="{GREEN}" fill-opacity="0.08"/>'
+                f'<rect x="75" y="6" width="60" height="62" fill="{PINK}" fill-opacity="0.08"/>'
+                f'<rect x="135" y="6" width="45" height="62" fill="{AMBER}" fill-opacity="0.08"/>'
+                f'<text x="4" y="17" font-family="{MONO}" font-size="9" fill="{GREEN}">BULL</text>'
+                f'<text x="79" y="17" font-family="{MONO}" font-size="9" fill="{PINK}">BEAR</text>'
+                f'<text x="139" y="17" font-family="{MONO}" font-size="9" fill="{AMBER}">FLAT</text>'
+                f'<path d="{d}" fill="none" stroke="{c}" stroke-width="2"/>'
+                f'<circle r="4.5" fill="#fff"><animateMotion dur="4s" {R} path="{d}"/></circle>'
+                + lab("REGIME-AWARE REWARD"))
+    return ""
+
+
 def card(pr):
     W, H = 620, 330
     col = pr["color"]
@@ -333,9 +496,7 @@ def card(pr):
 <text x="48" y="45" font-family="{MONO}" font-size="12" letter-spacing="1.6" fill="{col}">{e(pr['cat'])}</text>
 <text x="28" y="92" font-family="{SANS}" font-size="32" font-weight="800" fill="url(#tg)">{e(pr['title'])}</text>
 """]
-    if pr.get("award"):
-        s, w = chip(W - 28 - (mono_w(pr["award"], 12, 0.6) + 24), 25, pr["award"], AMBER, size=12, pad=12, h=26, fill_op=0.2)
-        p.append(s)
+    p.append(f'<g transform="translate(414 24)">{illus(pr["slug"], col)}</g>')
     for i, line in enumerate(pr["tag"]):
         p.append(f'<text x="28" y="{124 + i*22}" font-family="{SANS}" font-size="15.5" fill="{SOFT}">{e(line)}</text>')
     for i, (big, small) in enumerate(pr["stats"]):
@@ -455,6 +616,7 @@ def footer():
 
 if __name__ == "__main__":
     hero()
+    ticker()
     about()
     highlights()
     for pr in PROJECTS:
