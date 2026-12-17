@@ -65,11 +65,17 @@
 
 <img src="assets/h-exp.svg" width="100%" alt="05 Experience"/>
 
-<img src="assets/experience.svg" width="100%" alt="Experience: Product Management and Systems Engineering Intern at Oronzo LLP (Apr 2026 to now), AI/ML and Data Engineering Intern at Apollo Hospitals (Apr to Jun 2026), Invited Speaker at Initium 2026, AI Development Intern at Quad One (Apr to May 2025), B.Tech CSE (Data Science) at Woxsen University (2023 to 2027)"/>
+<img src="assets/experience.svg" width="100%" alt="Experience: Product Management and Systems Engineering Intern at Oronzo LLP (Apr 2026 to now), AI/ML and Data Engineering Intern at Apollo Hospitals (Apr to Jun 2026), AI Development Intern at Quad One (Apr to May 2025)"/>
 
 <br/>
 
-<img src="assets/h-tools.svg" width="100%" alt="06 Toolbox"/>
+<img src="assets/h-edu.svg" width="100%" alt="06 Education"/>
+
+<img src="assets/education.svg" width="100%" alt="B.Tech Computer Science and Engineering (Data Science), Woxsen University, Hyderabad, 2023 to 2027. CGPA 9.63, Gold Medal for Academic Performance, NPTEL Elite Top 2%."/>
+
+<br/>
+
+<img src="assets/h-tools.svg" width="100%" alt="07 Toolbox"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,java,ts,js,react,nodejs,express,fastapi,flask,mongodb,postgres,mysql,sqlite&perline=13" alt="Python, Java, TypeScript, JavaScript, React, Node.js, Express, FastAPI, Flask, MongoDB, PostgreSQL, MySQL, SQLite"/>
@@ -81,7 +87,7 @@
 
 <br/>
 
-<img src="assets/h-certs.svg" width="100%" alt="07 Certifications and Awards"/>
+<img src="assets/h-certs.svg" width="100%" alt="08 Certifications and Awards"/>
 
 <details>
 <summary><b>☁️ Generative AI & Cloud</b> · AWS · IBM</summary>
@@ -129,7 +135,7 @@
 
 <br/>
 
-<img src="assets/h-connect.svg" width="100%" alt="08 Let's Connect"/>
+<img src="assets/h-connect.svg" width="100%" alt="09 Let's Connect"/>
 
 <div align="center">
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-label="Education: B.Tech Computer Science and Engineering (Data Science), Woxsen University, 2023-2027, CGPA 9.63, Gold Medal">
+<title>Education: B.Tech Computer Science and Engineering (Data Science), Woxsen University, 2023-2027, CGPA 9.63, Gold Medal</title>
+<defs><style>.g { opacity:0; animation: in .7s ease-out forwards; } @keyframes in { from {opacity:0; transform: translateY(10px);} to {opacity:1; transform: translateY(0);} }
+.bob { animation: bob 3s ease-in-out infinite; } @keyframes bob { 50% { transform: translateY(-5px); } }</style>
+<radialGradient id="gl" cx="0" cy="0.5" r="0.7"><stop offset="0" stop-color="#34D399" stop-opacity="0.18"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1279" height="169" rx="18" fill="#0E1424" stroke="#1E2740"/>
+<rect x="0.5" y="0.5" width="1279" height="169" rx="18" fill="url(#gl)"/>
+<g class="bob" transform="translate(0 0)">
+  <circle cx="96" cy="85" r="46" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M60,78 L96,62 L132,78 L96,94 Z" fill="#34D399"/>
+  <path d="M74,85 L74,100 C84,110 108,110 118,100 L118,85 L96,95 Z" fill="#34D399" fill-opacity="0.75"/>
+  <line x1="128" y1="80" x2="128" y2="102" stroke="#FBBF24" stroke-width="2.5"/><circle cx="128" cy="104" r="3.5" fill="#FBBF24"/>
+</g>
+<g class="g">
+  <text x="176" y="62" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#E6EDF3">B.Tech, Computer Science &amp; Engineering (Data Science)</text>
+  <text x="176" y="94" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" fill="#34D399">Woxsen University, Hyderabad<tspan fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="14">   ·   2023 — 2027</tspan></text>
+</g>
+<g class="g" style="animation-delay:.3s">
+<rect x="176" y="114" width="103.6" height="32" rx="16.0" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.45"/><text x="227.8" y="134.7" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" letter-spacing="0.6" fill="#A78BFA">CGPA 9.63</text>
+<rect x="291.6" y="114" width="305.2" height="32" rx="16.0" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.45"/><text x="444.2" y="134.7" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" letter-spacing="0.6" fill="#FBBF24">GOLD MEDAL · ACADEMIC PERFORMANCE</text>
+<rect x="608.8" y="114" width="196.0" height="32" rx="16.0" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.45"/><text x="706.8" y="134.7" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" letter-spacing="0.6" fill="#22D3EE">NPTEL ELITE · TOP 2%</text>
+</g>
+</svg>

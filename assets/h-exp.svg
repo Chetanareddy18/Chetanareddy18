@@ -4,7 +4,7 @@
 <style>.sweep { animation: sw 3.5s ease-in-out infinite; } @keyframes sw { 0% { transform: translateX(-200px); opacity:0 } 30% {opacity:1} 100% { transform: translateX(1280px); opacity:0 } }</style></defs>
 <text x="2" y="44" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#34D399">05</text>
 <text x="52" y="44" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#8B95A7" letter-spacing="0.5">Experience</text>
-<text x="1278" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" fill="#8B95A7" letter-spacing="2">WHERE I'VE WORKED</text>
+<text x="1278" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" fill="#8B95A7" letter-spacing="2">INTERNSHIPS</text>
 <rect x="2" y="62" width="1276" height="2" fill="url(#l)" opacity="0.8"/>
 <rect class="sweep" x="0" y="61" width="160" height="4" rx="2" fill="#34D399"/>
 </svg>

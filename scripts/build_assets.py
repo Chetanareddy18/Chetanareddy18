@@ -520,15 +520,11 @@ def timeline():
         ("APR 2026 — NOW", "Product Management & Systems Engineering Intern", "Oronzo LLP", VIOLET,
          ["Reviewed and merged 308 pull requests across the product repositories.",
           "Owned functional, unit, white-box and black-box testing before releases."]),
-        ("20 AUG 2026", "Invited Speaker, Initium 2026", "Apollo Institute of Hospital Administration", PINK,
-         ["45-minute guest session."]),
         ("APR — JUN 2026", "AI/ML & Data Engineering Intern", "Apollo Hospitals, Hyderabad", CYAN,
          ["Published a simulated ICU vitals dataset on Kaggle: 383,540 records, 500 patients, 170+ downloads.",
           "Built an InfluxDB pipeline (61,930 rows, 19 SQL queries); causal ML recovered the true effect (-0.46 vs -0.51 days)."]),
         ("APR — MAY 2025", "AI Development Intern", "Quad One", AMBER,
          ["Built an AI chatbot and supported AI-agent and healthcare-analytics dashboard work."]),
-        ("2023 — 2027", "B.Tech CSE (Data Science)", "Woxsen University", GREEN,
-         ["CGPA 9.63 · Gold Medal for Academic Performance."]),
     ]
     y0 = 30
     heights = [70 + 26 * len(it[4]) for it in items]
@@ -551,7 +547,35 @@ def timeline():
             p.append(f'<text x="268" y="{cy + 38 + 26*j}" font-family="{SANS}" font-size="15.5" fill="{SOFT}">{e(ln)}</text>')
         p.append("</g>")
         y += heights[i]
-    save("experience.svg", "\n".join(p), W, H, "Experience: Oronzo LLP, Apollo Hospitals, Initium 2026 speaker, Quad One, Woxsen University")
+    save("experience.svg", "\n".join(p), W, H, "Experience: Oronzo LLP, Apollo Hospitals, Quad One")
+
+
+# ---------------------------------------------------------------- education
+def education():
+    W, H = 1280, 170
+    p = [f"""<defs><style>.g {{ opacity:0; animation: in .7s ease-out forwards; }} @keyframes in {{ from {{opacity:0; transform: translateY(10px);}} to {{opacity:1; transform: translateY(0);}} }}
+.bob {{ animation: bob 3s ease-in-out infinite; }} @keyframes bob {{ 50% {{ transform: translateY(-5px); }} }}</style>
+<radialGradient id="gl" cx="0" cy="0.5" r="0.7"><stop offset="0" stop-color="{GREEN}" stop-opacity="0.18"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="{PANEL}" stroke="{LINE}"/>
+<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="url(#gl)"/>
+<g class="bob" transform="translate(0 0)">
+  <circle cx="96" cy="85" r="46" fill="{GREEN}" fill-opacity="0.1" stroke="{GREEN}" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M60,78 L96,62 L132,78 L96,94 Z" fill="{GREEN}"/>
+  <path d="M74,85 L74,100 C84,110 108,110 118,100 L118,85 L96,95 Z" fill="{GREEN}" fill-opacity="0.75"/>
+  <line x1="128" y1="80" x2="128" y2="102" stroke="{AMBER}" stroke-width="2.5"/><circle cx="128" cy="104" r="3.5" fill="{AMBER}"/>
+</g>
+<g class="g">
+  <text x="176" y="62" font-family="{SANS}" font-size="25" font-weight="800" fill="{TEXT}">B.Tech, Computer Science &amp; Engineering (Data Science)</text>
+  <text x="176" y="94" font-family="{SANS}" font-size="18" fill="{GREEN}">Woxsen University, Hyderabad<tspan fill="{MUTED}" font-family="{MONO}" font-size="14">   ·   2023 — 2027</tspan></text>
+</g>"""]
+    x = 176
+    p.append('<g class="g" style="animation-delay:.3s">')
+    for label, col in [("CGPA 9.63", VIOLET), ("GOLD MEDAL · ACADEMIC PERFORMANCE", AMBER), ("NPTEL ELITE · TOP 2%", CYAN)]:
+        sv, w = chip(x, 114, label, col, size=13, pad=14, h=32, fill_op=0.14)
+        p.append(sv)
+        x += w + 12
+    p.append("</g>")
+    save("education.svg", "\n".join(p), W, H, "Education: B.Tech Computer Science and Engineering (Data Science), Woxsen University, 2023-2027, CGPA 9.63, Gold Medal")
 
 
 # ---------------------------------------------------------------- toolbox
@@ -622,6 +646,7 @@ if __name__ == "__main__":
     for pr in PROJECTS:
         card(pr)
     timeline()
+    education()
     toolbox()
     footer()
     for slug, num, title, sub, col in [
@@ -629,9 +654,10 @@ if __name__ == "__main__":
         ("wins", "02", "Highlights", "THE SHORT VERSION", AMBER),
         ("work", "03", "Featured Work", "CLICK A CARD TO OPEN IT", PINK),
         ("more", "04", "More Builds", "ML · DATA · SECURITY · VISION", CYAN),
-        ("exp", "05", "Experience", "WHERE I'VE WORKED", GREEN),
-        ("tools", "06", "Toolbox", "WHAT I WORK WITH", BLUE),
-        ("certs", "07", "Certifications & Awards", "KEEP LEARNING", ORANGE),
-        ("connect", "08", "Let's Connect", "OPEN TO AI/ML & DATA ROLES", VIOLET),
+        ("exp", "05", "Experience", "INTERNSHIPS", GREEN),
+        ("edu", "06", "Education", "WHERE I STUDY", AMBER),
+        ("tools", "07", "Toolbox", "WHAT I WORK WITH", BLUE),
+        ("certs", "08", "Certifications & Awards", "KEEP LEARNING", ORANGE),
+        ("connect", "09", "Let's Connect", "OPEN TO AI/ML & DATA ROLES", VIOLET),
     ]:
         header(slug, num, title, sub, col)
